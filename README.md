@@ -2,6 +2,7 @@
 
 <p align="center">
   <a href="https://www.getkalki.xyz/download"><strong>Download KALKI</strong></a> &nbsp; · &nbsp;
+  <a href="KALKI-Product-Book.pdf">Product Book (PDF)</a> &nbsp; · &nbsp;
   <a href="https://www.getkalki.xyz/docs">First steps</a> &nbsp; · &nbsp;
   <a href="https://www.getkalki.xyz/live-copilot">Live Copilot</a> &nbsp; · &nbsp;
   <a href="https://www.getkalki.xyz/changelog">Release notes</a> &nbsp; · &nbsp;
